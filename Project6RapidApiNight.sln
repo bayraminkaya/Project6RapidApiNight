@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Project6RapidApiNight", "Project6RapidApiNight\Project6RapidApiNight.csproj", "{F7C487CC-B583-47B0-9C2A-C1A466E46573}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F7C487CC-B583-47B0-9C2A-C1A466E46573}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F7C487CC-B583-47B0-9C2A-C1A466E46573}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F7C487CC-B583-47B0-9C2A-C1A466E46573}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F7C487CC-B583-47B0-9C2A-C1A466E46573}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {19D0C0D6-95E3-4D53-853D-0AED4CBA8661}
+	EndGlobalSection
+EndGlobal
